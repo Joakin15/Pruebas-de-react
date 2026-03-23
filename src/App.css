@@ -1,0 +1,41 @@
+/* 1. EL CONTENEDOR PRINCIPAL (La "Caja" que envuelve todo) */
+.container {
+  max-width: 400px; /* No deja que el post sea demasiado ancho */
+  margin: 20px auto; /* Centra el post en la pantalla */
+  padding: 20px; /* Espacio de "aire" dentro de la caja */
+  border: 1px solid #dbdbdb; /* El borde gris típico de Instagram */
+  border-radius: 8px; /* Esquinas redondeadas */
+  font-family: Arial, sans-serif; /* Un tipo de letra limpio */
+  background-color: white; /* Fondo blanco para que resalte */
+}
+
+/* 2. LOS TÍTULOS (h1) */
+h1 {
+  font-size: 1.2rem; /* Tamaño de letra elegante, no muy grande */
+  color: #262626; /* Un negro casi puro */
+  text-align: center; /* Título centrado */
+}
+
+/* 3. SECCIÓN DE LIKES */
+.seccion-likes {
+  display: flex; /* Ponemos el botón y el texto en fila */
+  align-items: center; /* Los alineamos perfectamente al centro */
+  gap: 10px; /* Espacio de separación entre botón y texto */
+  margin-bottom: 15px; /* Espacio por debajo antes de la línea */
+}
+
+/* 4. ESTILO DE LOS BOTONES */
+button {
+  background-color: #0095f6; /* Azul de Instagram */
+  color: white; /* Letras blancas */
+  border: none; /* Quitamos el borde feo por defecto */
+  padding: 8px 16px; /* Tamaño del botón */
+  border-radius: 4px; /* Esquinas un poco suaves */
+  cursor: pointer; /* Sale la "manita" al pasar el ratón */
+  font-weight: bold; /* Letra negrita */
+}
+
+/* Efecto al pasar el ratón por encima del botón */
+button:hover {
+  background-color: #1877f2;
+}
